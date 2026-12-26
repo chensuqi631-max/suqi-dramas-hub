@@ -1,0 +1,36 @@
+{
+  "brand": {
+    "name": "Suqi Short Dramas",
+    "handle": "@suqi.chen",
+    "tiktok": "https://www.tiktok.com/@suqi.chen"
+  },
+  "updated": "2026-12-25",
+  "tagline": "Daily short dramas. Full series on StardustTV.",
+  "analytics": {
+    "provider": "abacus",
+    "endpoint": "https://abacus.jasoncameron.dev",
+    "namespace": "suqi-hub-v1"
+  },
+  "dramas": [
+    {
+      "id": "607028",
+      "badge": "Featured today",
+      "title": "They Framed the Wrong Daughter-in-Law.",
+      "hook": "Her sister-in-law framed her for arson. Then her \"evil\" mother-in-law woke up and fought for her.",
+      "code": "247697551",
+      "cover": "covers/607028.jpg",
+      "cover_alt": "A furious mother-in-law defending her daughter-in-law",
+      "link": "https://abroad.yd126.com/ab_short/stardusttv/3iCSL8W7UN"
+    },
+    {
+      "id": "593186",
+      "badge": "New today",
+      "title": "They Threw Her Out Pregnant.",
+      "hook": "Set up and thrown out pregnant, she returns as a top surgeon — with six kids in tow.",
+      "code": "336723661",
+      "cover": "covers/593186.jpg",
+      "cover_alt": "A young mother in tears after being thrown out by her family",
+      "link": "https://abroad.yd126.com/ab_short/stardusttv/cWQq4Vh3JV"
+    }
+  ]
+}
