@@ -1,5 +1,7 @@
 # Suqi Short Dramas — daily hub
 
+**Live:** https://chensuqi631-max.github.io/suqi-dramas-hub/ — repo `chensuqi631-max/suqi-dramas-hub`, GitHub Pages from `main` / root.
+
 Mobile-first English landing page for the TikTok account **@suqi.chen**. Lists today's 2 dramas with cover, title, one-line hook, StardustTV search code (big + copy), and a button straight to the official StardustTV spread link.
 
 ## Files
@@ -39,9 +41,9 @@ git push
 
 ## Click tracking
 
-- Free counter API: Abacus (`https://abacus.jasoncameron.dev`), namespace `suqi-hub-v1`.
+- Free counter API: Abacus (`https://abacus.jasoncameron.dev`), namespace `suqi-hub-live`.
 - Keys: `view-home` (page views), `click-<id>` (main button clicks), `copy-<id>` (copy code button).
-- Read: `powershell -File stats.ps1` or open `https://abacus.jasoncameron.dev/get/suqi-hub-v1/click-607028` etc.
+- Read: `powershell -File stats.ps1` or open `https://abacus.jasoncameron.dev/get/suqi-hub-live/click-607028` etc.
 - The tracker is fire-and-forget (`fetch` + `no-cors`); it never blocks the button navigation.
 - Second source: 王牌智媒 `effect_list` `link_click_num` for the drama (official spread_link clicks, includes traffic from other sources).
 
