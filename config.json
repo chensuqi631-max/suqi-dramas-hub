@@ -9,7 +9,7 @@
   "analytics": {
     "provider": "abacus",
     "endpoint": "https://abacus.jasoncameron.dev",
-    "namespace": "suqi-hub-v1"
+    "namespace": "suqi-hub-live"
   },
   "dramas": [
     {
