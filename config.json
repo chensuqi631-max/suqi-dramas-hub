@@ -4,7 +4,7 @@
     "handle": "@suqi.chen",
     "tiktok": "https://www.tiktok.com/@suqi.chen"
   },
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "tagline": "Daily short dramas. Full series on StardustTV.",
   "analytics": {
     "provider": "abacus",
@@ -13,24 +13,24 @@
   },
   "dramas": [
     {
-      "id": "626719",
+      "id": "636095",
       "badge": "New today",
+      "title": "They Forced the Heiress to Kneel.",
+      "hook": "A fake heiress forces the real one to kneel — then Ethan Cole walks in.",
+      "code": "116255446",
+      "cover": "covers/636095.jpg",
+      "cover_alt": "A young woman calling out as two men hold her by the shoulders",
+      "link": "https://abroad.yd126.com/ab_short/stardusttv/xehIMURazI"
+    },
+    {
+      "id": "626719",
+      "badge": "Still trending",
       "title": "Pregnant, He Wants Her Out.",
       "hook": "Eight months pregnant, her husband wants her out — until she shows him who really controls the trust.",
       "code": "335815798",
       "cover": "covers/626719.jpg",
       "cover_alt": "A pregnant woman holding a trust document while facing her husband",
       "link": "https://abroad.yd126.com/ab_short/stardusttv/rhC8gP92xh"
-    },
-    {
-      "id": "593186",
-      "badge": "Still trending",
-      "title": "They Threw Her Out Pregnant.",
-      "hook": "Set up and thrown out pregnant, she returns as a top surgeon — with six kids in tow.",
-      "code": "336723661",
-      "cover": "covers/593186.jpg",
-      "cover_alt": "A young mother in tears after being thrown out by her family",
-      "link": "https://abroad.yd126.com/ab_short/stardusttv/cWQq4Vh3JV"
     }
   ]
 }
